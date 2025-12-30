@@ -1,0 +1,28 @@
+# Task: Smart Story Visualization Agent (Web App)
+
+- [x] Initial CLI Implementation
+    - [x] CLI Agent logic and tools
+    - [x] API Key and Model configuration
+- [x] Web Application Conversion [/]
+    - [x] Backend: FastAPI Server [/]
+        - [x] Create `server.py` with API endpoints
+        - [x] Integrate agent logic with backend
+    - [x] Frontend: Vite/React Cinematic UI [/]
+        - [x] Initialize Vite project
+        - [x] Design cinematic dashboard and gallery
+        - [x] Connect Frontend to Backend
+- [x] Finalize and Verify
+    - [x] Test end-to-end story visualization in browser
+    - [x] Update `walkthrough.md` with web app details
+- [x] Reorganize Project Structure
+    - [x] Move backend files to `backend/` folder
+    - [x] Fix `start.bat` script
+- [x] Integrate Google Gemini Direct
+    - [x] Install `google-generativeai`
+    - [x] Update `agent.py` to use Gemini API
+    - [x] Verify Harry Potter visualization
+- [x] Prepare for GitHub Deployment
+    - [x] Refactor `config.py` to use `.env`
+    - [x] Create `.gitignore` and `.env.example`
+    - [x] Initialize Git and commit code
+    - [x] Push to Remote Repository (GitHub)

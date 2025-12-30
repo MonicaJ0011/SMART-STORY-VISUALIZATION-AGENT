@@ -1,0 +1,11 @@
+langchain
+langchain-openai
+langchain-community
+python-dotenv
+requests
+wikipedia
+duckduckgo-search
+openai
+fastapi
+uvicorn
+fastapi-cors
